@@ -1,0 +1,28 @@
+{
+  "resource": "cfx-vrd-storage",
+  "version": "1.0.0",
+  "download": "https://portal.cfx.re/assets/granted-assets?page=1&sort=asset.updated_at&direction=asc&search=cfx-vrd-storage",
+  "changelog": {
+    "1.0.0": [
+      "First release: Cypress Self Storage, a full self-storage facility inside the Cypress Flats warehouse: lobby with front desk, security office, staff room, staff lockers, toilets, drive-in hall, loading bay with a working dock door, stairwell, fire-exit corridor and two storage floors.",
+      "85 storage units (38 ground floor, 41 first floor, 6 drive-in), each with a real GTA door and ready-made qb-doorlock / ox_doorlock configs (doorlock/).",
+      "Entity sets per unit: unfurnished or furnished as household boxes, furniture, workshop, archive or vehicle parts, with a varied mix on by default.",
+      "Drive-in freight elevator that really moves players and vehicles between the floors (no framework needed; Config.Moving = false for a fade/teleport elevator)."
+    ]
+  },
+  "notes": {
+    "1.0.0": {
+      "added": [
+        "First release: Cypress Self Storage, a full self-storage facility inside the Cypress Flats warehouse: lobby with front desk, security office, staff room, staff lockers, toilets, drive-in hall, loading bay with a working dock door, stairwell, fire-exit corridor and two storage floors.",
+        "85 storage units (38 ground floor, 41 first floor, 6 drive-in), each with a real GTA door and ready-made qb-doorlock / ox_doorlock configs (doorlock/).",
+        "Entity sets per unit: unfurnished or furnished as household boxes, furniture, workshop, archive or vehicle parts, with a varied mix on by default.",
+        "Drive-in freight elevator that really moves players and vehicles between the floors (no framework needed; Config.Moving = false for a fade/teleport elevator)."
+      ],
+      "changed": [],
+      "fixed": []
+    }
+  },
+  "released": {
+    "1.0.0": "2026-12-13"
+  }
+}
