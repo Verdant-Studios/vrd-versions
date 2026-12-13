@@ -1,0 +1,28 @@
+{
+  "resource": "cfx-vrd-su-national",
+  "version": "1.0.0",
+  "download": "https://portal.cfx.re/assets/granted-assets?page=1&sort=asset.updated_at&direction=asc&search=cfx-vrd-su-national",
+  "changelog": {
+    "1.0.0": [
+      "First release: Brickyard Self Storage, a full self-storage facility in the old National Transfer & Storage brick warehouse in Murrieta Heights: lobby with the Brickyard brand wall, office, units lobby with security doors, staff room, staff lockers, toilets, a drive-in hall straight through the building, an east hall, a first floor of walk-in units and two stairwells.",
+      "86 storage units (7 drive-up, 74 walk-in including 3 XL, 5 street units), each behind a real GTA roller door with ready-made qb-doorlock / ox_doorlock configs (doorlock/).",
+      "Entity sets per unit: unfurnished or furnished as household boxes, furniture, workshop, archive or vehicle parts, with 65 units furnished by default.",
+      "Vans drive in through the building's south gate and out of its north gate, up to the drive-up units. No scripts needed."
+    ]
+  },
+  "notes": {
+    "1.0.0": {
+      "added": [
+        "First release: Brickyard Self Storage, a full self-storage facility in the old National Transfer & Storage brick warehouse in Murrieta Heights: lobby with the Brickyard brand wall, office, units lobby with security doors, staff room, staff lockers, toilets, a drive-in hall straight through the building, an east hall, a first floor of walk-in units and two stairwells.",
+        "86 storage units (7 drive-up, 74 walk-in including 3 XL, 5 street units), each behind a real GTA roller door with ready-made qb-doorlock / ox_doorlock configs (doorlock/).",
+        "Entity sets per unit: unfurnished or furnished as household boxes, furniture, workshop, archive or vehicle parts, with 65 units furnished by default.",
+        "Vans drive in through the building's south gate and out of its north gate, up to the drive-up units. No scripts needed."
+      ],
+      "changed": [],
+      "fixed": []
+    }
+  },
+  "released": {
+    "1.0.0": "2026-12-13"
+  }
+}
