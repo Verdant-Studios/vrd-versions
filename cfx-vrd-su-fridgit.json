@@ -7,7 +7,8 @@
       "First release: Icehouse Self Storage, a full self-storage facility in the old Fridgit cold store in Cypress Flats: reception with the Icehouse brand wall, manager's office, security office, staff lockers, staff room, toilets, two walk-in halls and a drive-in hall.",
       "47 storage units (18 in hall A, 18 in hall B, 11 drive-up units in the drive-in hall), each behind a real GTA roller door with ready-made qb-doorlock / ox_doorlock configs (doorlock/).",
       "Entity sets per unit: unfurnished or furnished as household boxes, furniture, workshop, archive or vehicle parts, with 34 units furnished by default.",
-      "Drive-in hall reached by vehicle from the cold store's drive-through passage through two roller-shutter loading doors. No scripts needed."
+      "Drive-in hall reached by vehicle from the cold store's drive-through passage through two roller-shutter loading doors. No scripts needed.",
+      "Outside rebranded: the old Fridgit names are gone from the walls, the roof and the distant LOD models; Icehouse fascia signs on the street and south faces (lit at night), a matching name plate and a painted steel front door."
     ]
   },
   "notes": {
@@ -16,7 +17,8 @@
         "First release: Icehouse Self Storage, a full self-storage facility in the old Fridgit cold store in Cypress Flats: reception with the Icehouse brand wall, manager's office, security office, staff lockers, staff room, toilets, two walk-in halls and a drive-in hall.",
         "47 storage units (18 in hall A, 18 in hall B, 11 drive-up units in the drive-in hall), each behind a real GTA roller door with ready-made qb-doorlock / ox_doorlock configs (doorlock/).",
         "Entity sets per unit: unfurnished or furnished as household boxes, furniture, workshop, archive or vehicle parts, with 34 units furnished by default.",
-        "Drive-in hall reached by vehicle from the cold store's drive-through passage through two roller-shutter loading doors. No scripts needed."
+        "Drive-in hall reached by vehicle from the cold store's drive-through passage through two roller-shutter loading doors. No scripts needed.",
+        "Outside rebranded: the old Fridgit names are gone from the walls, the roof and the distant LOD models; Icehouse fascia signs on the street and south faces (lit at night), a matching name plate and a painted steel front door."
       ],
       "changed": [],
       "fixed": []
