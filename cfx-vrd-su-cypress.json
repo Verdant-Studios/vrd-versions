@@ -21,7 +21,21 @@
         "Outside: a lit Cypress Self Storage sign over the drive-in gate and a matching name plate with the opening hours by the front door, an aluminium-framed glass front door, and a tidy entrance (the propane tank is gone)."
       ],
       "changed": [],
-      "fixed": []
+      "fixed": [],
+      "files": {
+        "added": [],
+        "changed": [
+          "stream/vanilla_edits/ymap/bkr_id1_18_strm_0.ymap",
+          "stream/vanilla_edits/ymap/bkr_id1_rd.ymap",
+          "stream/vanilla_edits/ymap/bkr_id1_rd_strm_7.ymap",
+          "stream/ydr/vrd_storage_brand_sign.ydr",
+          "stream/ydr/vrd_storage_entrance_plate.ydr",
+          "stream/ymap/vrd_storage.ymap",
+          "stream/ytd/vrd_storage_brand_sign.ytd",
+          "stream/ytyp/vrd_storage.ytyp"
+        ],
+        "removed": []
+      }
     }
   },
   "released": {
